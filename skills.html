@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🧠 Skill Progress Tracker</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧠 Skill Progress Tracker</h1>
+    <p>Track your tech stack like a queen 👑</p>
+  </header>
+
+  <main>
+    <form id="skillForm">
+      <input type="text" id="skillName" placeholder="E.g. Python, HTML" required />
+      <select id="skillLevel">
+        <option value="25">Beginner</option>
+        <option value="50">Intermediate</option>
+        <option value="75">Advanced</option>
+        <option value="100">Pro</option>
+      </select>
+      <button type="submit">➕ Add Skill</button>
+    </form>
+
+    <section id="skillList"></section>
+  </main>
+
+  <script src="../skills.js"></script>
+</body>
+</html>

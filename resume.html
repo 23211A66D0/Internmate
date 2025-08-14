@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>📄 Resume Generator - InternMate</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <h1>📄 Mini Resume Generator</h1>
+    <p>Build your resume like a boss 💼</p>
+  </header>
+
+  <main>
+    <form id="resumeForm">
+      <input type="text" id="yourName" placeholder="Your Name" required />
+      <textarea id="yourSkills" placeholder="Skills (comma separated)" required></textarea>
+      <textarea id="yourProjects" placeholder="Projects (comma separated)" required></textarea>
+      <select id="theme">
+        <option value="modern">Modern</option>
+        <option value="minimal">Minimalist</option>
+        <option value="pink">Pink Princess 💕</option>
+      </select>
+      <button type="submit">✨ Generate Resume</button>
+    </form>
+
+    <button onclick="downloadPDF()">⬇️ Download PDF</button>
+
+    <section id="resumeOutput" class="resume modern"></section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="../resume.js"></script>
+</body>
+</html>

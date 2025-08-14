@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🧾 Interview Journal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧾 Interview Journal</h1>
+    <p>Reflect, record, and rise 💼</p>
+  </header>
+
+  <main>
+    <form id="journalForm">
+      <input type="text" id="company" placeholder="Company Name" required />
+      <input type="number" id="rounds" placeholder="No. of Rounds" required />
+      <textarea id="questions" placeholder="Questions asked..." required></textarea>
+      <textarea id="feeling" placeholder="How you felt..." required></textarea>
+      <textarea id="lessons" placeholder="Lessons learned..." required></textarea>
+      <button type="submit">➕ Add Entry</button>
+    </form>
+
+    <section id="journalEntries"></section>
+  </main>
+
+  <script src="module.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>InternMate - Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💼 InternMate</h1>
+    <p>Your Internship & Job Application Tracker</p>
+  </header>
+
+  <main>
+    <!-- 🔹 Application Form -->
+    <section class="form-section">
+      <h2>Add New Application</h2>
+      <form id="appForm">
+        <input type="text" id="company" placeholder="Company Name" required>
+        <input type="text" id="role" placeholder="Role" required>
+        <input type="text" id="stipend" placeholder="Stipend">
+        <input type="date" id="deadline" required>
+        <select id="status">
+          <option value="Wishlist">🌟 Wishlist</option>
+          <option value="Applied">📤 Applied</option>
+          <option value="Interviewing">📞 Interviewing</option>
+          <option value="Selected">✅ Selected</option>
+          <option value="Rejected">❌ Rejected</option>
+        </select>
+        <input type="text" id="hr" placeholder="HR Contact">
+        <input type="url" id="linkedin" placeholder="LinkedIn URL">
+        <button type="submit">➕ Add Application</button>
+      </form>
+    </section>
+
+    <!-- 🔹 Application List -->
+    <section class="tracker-section">
+      <h2>📂 Your Applications</h2>
+      <div id="appList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

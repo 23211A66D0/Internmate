@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🎯 Weekly Goal Board</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎯 Weekly Goal Board</h1>
+    <p>Track your weekly goals and slay your targets 💅</p>
+  </header>
+
+  <main>
+    <form id="goalForm">
+      <input type="text" id="goalInput" placeholder="E.g. Solve 10 DSA problems" required />
+      <button type="submit">➕ Add Goal</button>
+    </form>
+
+    <section id="progressBarContainer">
+      <label>Progress:</label>
+      <progress id="progressBar" value="0" max="100"></progress>
+    </section>
+
+    <ul id="goalList"></ul>
+  </main>
+
+  <script src="goal.js"></script>
+</body>
+</html>
